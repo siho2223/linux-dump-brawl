@@ -1,0 +1,8 @@
+704a300000-704a800000 rwxp 00000000 103:11 918822                        /data/app/~~xyz==/com.example.app-abc==/lib/arm64/libtarget.so
+704a800000-704ab00000 r-xp 00500000 103:11 918822                        /data/app/~~xyz==/com.example.app-abc==/lib/arm64/libtarget.so
+704ab00000-704ab80000 r--p 00800000 103:11 918822                        /data/app/~~xyz==/com.example.app-abc==/lib/arm64/libtarget.so
+704ab80000-704abc0000 rw-p 00880000 103:11 918822                        /data/app/~~xyz==/com.example.app-abc==/lib/arm64/libtarget.so
+704abc0000-704abc8000 rw-p 00000000 00:00 0
+704ac00000-704b000000 r--p 00000000 fd:05 2031                          /system/lib64/libc.so
+704b000000-704b300000 r-xp 00400000 fd:05 2031                          /system/lib64/libc.so
+7ffd100000-7ffd300000 rw-p 00000000 00:00 0                              [stack]
